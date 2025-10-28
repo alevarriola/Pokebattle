@@ -53,16 +53,16 @@ Para crear versiones ejecutables para jugadores (Windows, macOS, Linux):
 - Si faltan imágenes o audio, asegúrate de que los nombres y rutas coinciden entre los scripts y la carpeta `game/images` o `game/audio`.
 - Para reiniciar el juego y limpiar datos compilados, puedes borrar los archivos `.rpyc` y la carpeta `cache/` dentro de `game/` (Ren'Py los regenerará). Haz copia de `saves/` si necesitas conservar partidas.
 
-## Contribuir
-Si deseas contribuir:
-- Abre un issue describiendo el cambio o bug.
-- En PRs, explica claramente los cambios, incluye screenshots si afectan a la UI y mantén el estilo del proyecto.
+## Autor
+
+Alejandro A.  
+Programador en constante formación.  
+
+GitHub: @alevarriola
+
+---
 
 ## Licencia
-Actualmente no se ha especificado una licencia en este repositorio. Si eres el autor y quieres permitir contribuciones / distribución, considera añadir una licencia (por ejemplo MIT) creando un archivo `LICENSE`.
-
-## Contacto
-Si necesitas ayuda o quieres coordinar cambios, añade un issue o contacta al mantenedor del repo.
 
 ---
 
