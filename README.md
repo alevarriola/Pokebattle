@@ -61,9 +61,3 @@ Programador en constante formación.
 GitHub: @alevarriola
 
 ---
-
-## Licencia
-
----
-
-README generado automáticamente. Si quieres que lo traduzca o amplíe (por ejemplo: instrucciones específicas para empaquetado en Windows, dependencias adicionales, o agregar una licencia), dime qué prefieres y lo actualizo.
